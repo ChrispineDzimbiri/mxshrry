@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>Our Menu | Max & Sherry Restaurant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Roboto&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles/ui.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary navigation">
+        <div class="nav-left" aria-label="Left navigation links">
+          <a href="about.html">Our Story</a>
+          <a href="index.html">Home</a>
+        </div>
+        <div class="logo" aria-label="Site logo">
+          <a href="index.html">Max & Sherry</a>
+        </div>
+        <div class="nav-right" aria-label="Right navigation links">
+          <a href="categories.html">Categories</a>
+          <a href="contact.html">Reservations</a>
+          <div class="menu-icon" role="button" tabindex="0" aria-label="Menu toggle">
+            <i aria-hidden="true" class="fas fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header menu-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html" class="breadcrumb-item">Home</a>
+        <span class="breadcrumb-item active">Our Menu</span>
+      </div>
+      <h1 class="page-title">Our Menu</h1>
+      <p class="page-subtitle">Discover the authentic flavors of Malawi through our carefully crafted dishes</p>
+    </div>
+  </section>
+
+  <!-- Menu Tabs -->
+  <section class="menu-tabs">
+    <div class="container">
+      <div class="tabs">
+        <div class="tab-header">
+          <div class="tab-item active" data-tab="breakfast">
+            <i class="fas fa-coffee"></i>
+            Breakfast
+          </div>
+          <div class="tab-item" data-tab="lunch">
+            <i class="fas fa-utensils"></i>
+            Lunch
+          </div>
+          <div class="tab-item" data-tab="dinner">
+            <i class="fas fa-moon"></i>
+            Dinner
+          </div>
+          <div class="tab-item" data-tab="drinks">
+            <i class="fas fa-glass-cheers"></i>
+            Drinks
+          </div>
+        </div>
+        
+        <!-- Breakfast Tab -->
+        <div class="tab-content active" id="breakfast">
+          <div class="menu-category">
+            <h2 class="category-title">Traditional Breakfast</h2>
+            <p class="category-description">Start your day with authentic Malawian breakfast favorites made with love and tradition</p>
+            
+            <div class="menu-items-grid">
+              <div class="menu-item-card slide-up">
+                <div class="menu-item-image">
+                  <img src="images/6.jpg" alt="Mandasi & Tea">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="mandasi">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Mandasi & Tea</h3>
+                  <p class="item-description">Freshly fried Malawian doughnuts served with spiced tea - the perfect morning comfort</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 2,500</span>
+                    <span class="item-tag">Vegetarian</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Mandasi & Tea" data-price="2500">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+              
+              <div class="menu-item-card slide-up" style="animation-delay: 0.1s;">
+                <div class="menu-item-image">
+                  <img src="images/4.jpg" alt="Nsima with Beans">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="nsima">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Nsima with Beans</h3>
+                  <p class="item-description">Traditional maize porridge served with hearty bean relish - a classic Malawian start</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 3,500</span>
+                    <span class="item-tag vegan">Vegan</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Nsima with Beans" data-price="3500">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+              
+              <div class="menu-item-card slide-up" style="animation-delay: 0.2s;">
+                <div class="menu-item-image">
+                  <img src="images/15.jpg" alt="Eggs & Toast">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="eggs">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Eggs & Toast</h3>
+                  <p class="item-description">Farm fresh eggs any style with toasted bread and fresh local butter</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 4,000</span>
+                    <span class="item-tag">Vegetarian</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Eggs & Toast" data-price="4000">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+
+              <div class="menu-item-card slide-up" style="animation-delay: 0.3s;">
+                <div class="menu-item-image">
+                  <img src="images/6.jpg" alt="Fruit Platter">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="fruit">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Tropical Fruit Platter</h3>
+                  <p class="item-description">Fresh seasonal fruits including mango, pineapple, banana, and papaya</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 3,000</span>
+                    <span class="item-tag vegan">Vegan</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Tropical Fruit Platter" data-price="3000">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Lunch Tab -->
+        <div class="tab-content" id="lunch">
+          <div class="menu-category">
+            <h2 class="category-title">Lunch Specials</h2>
+            <p class="category-description">Hearty midday meals to fuel your day with authentic Malawian flavors</p>
+            
+            <div class="menu-items-grid">
+              <div class="menu-item-card slide-up">
+                <div class="menu-item-image">
+                  <img src="images/6.jpg" alt="Nsima with Chicken Stew">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="chicken-stew">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Nsima with Chicken Stew</h3>
+                  <p class="item-description">Traditional maize porridge with tender chicken in rich tomato sauce</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 6,500</span>
+                    <span class="item-tag spicy">Spicy</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Nsima with Chicken Stew" data-price="6500">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+              
+              <div class="menu-item-card slide-up" style="animation-delay: 0.1s;">
+                <div class="menu-item-image">
+                  <img src="images/1.jpg" alt="Lake Chambo">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="chambo">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Lake Chambo</h3>
+                  <p class="item-description">Fresh Chambo fish from Lake Malawi, grilled with local spices and herbs</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 7,500</span>
+                    <span class="item-tag">Fresh Catch</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Lake Chambo" data-price="7500">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+              
+              <div class="menu-item-card slide-up" style="animation-delay: 0.2s;">
+                <div class="menu-item-image">
+                  <img src="images/7.jpg" alt="Vegetable Platter">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="vegetable-platter">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Vegetable Platter</h3>
+                  <p class="item-description">Assorted seasonal vegetables with rich peanut sauce and local greens</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 5,000</span>
+                    <span class="item-tag vegan">Vegan</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Vegetable Platter" data-price="5000">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+
+              <div class="menu-item-card slide-up" style="animation-delay: 0.3s;">
+                <div class="menu-item-image">
+                  <img src="images/9.jpg" alt="Beef Skewers">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="beef-skewers">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Beef Skewers</h3>
+                  <p class="item-description">Marinated beef grilled on skewers with fresh vegetables and spices</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 7,000</span>
+                    <span class="item-tag">Grilled</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Beef Skewers" data-price="7000">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Dinner Tab -->
+        <div class="tab-content" id="dinner">
+          <div class="menu-category">
+            <h2 class="category-title">Dinner Favorites</h2>
+            <p class="category-description">Evening meals to satisfy your cravings with authentic Malawian hospitality</p>
+            
+            <div class="menu-items-grid">
+              <div class="menu-item-card slide-up">
+                <div class="menu-item-image">
+                  <img src="images/10.jpg" alt="Goat Curry">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="goat-curry">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Goat Curry</h3>
+                  <p class="item-description">Tender goat meat slow-cooked in aromatic curry spices with coconut milk</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 8,500</span>
+                    <span class="item-tag spicy">Spicy</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Goat Curry" data-price="8500">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+              
+              <div class="menu-item-card slide-up" style="animation-delay: 0.1s;">
+                <div class="menu-item-image">
+                  <img src="images/3.jpg" alt="Fish Kapenta">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="kapenta">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Fish Kapenta</h3>
+                  <p class="item-description">Small dried fish sautéed with tomatoes, onions, and local spices</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 6,000</span>
+                    <span class="item-tag">Traditional</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Fish Kapenta" data-price="6000">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+              
+              <div class="menu-item-card slide-up" style="animation-delay: 0.2s;">
+                <div class="menu-item-image">
+                  <img src="images/11.jpg" alt="Lamb Shank">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="lamb-shank">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Lamb Shank Delight</h3>
+                  <p class="item-description">Slow-cooked lamb shank with traditional Malawian herbs and vegetables</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 9,500</span>
+                    <span class="item-tag">Chef's Special</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Lamb Shank Delight" data-price="9500">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+
+              <div class="menu-item-card slide-up" style="animation-delay: 0.3s;">
+                <div class="menu-item-image">
+                  <img src="images/9.jpg" alt="Vegetable Curry">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="vegetable-curry">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Vegetable Curry</h3>
+                  <p class="item-description">Seasonal vegetables in rich coconut curry with traditional spices</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 5,500</span>
+                    <span class="item-tag vegan">Vegan</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Vegetable Curry" data-price="5500">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Drinks Tab -->
+        <div class="tab-content" id="drinks">
+          <div class="menu-category">
+            <h2 class="category-title">Beverages</h2>
+            <p class="category-description">Refresh yourself with our selection of traditional and modern drinks</p>
+            
+            <div class="menu-items-grid">
+              <div class="menu-item-card slide-up">
+                <div class="menu-item-image">
+                  <img src="images/11.jpg" alt="Fresh Juice">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="fresh-juice">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Fresh Juice</h3>
+                  <p class="item-description">Seasonal fruit juice (mango, pineapple, or passion fruit) - freshly squeezed</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 2,000</span>
+                    <span class="item-tag vegan">Vegan</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Fresh Juice" data-price="2000">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+              
+              <div class="menu-item-card slide-up" style="animation-delay: 0.1s;">
+                <div class="menu-item-image">
+                  <img src="images/4.jpg" alt="Malawian Tea">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="malawian-tea">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Malawian Tea</h3>
+                  <p class="item-description">Traditional spiced tea with milk and local herbs - the perfect comfort drink</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 1,500</span>
+                    <span class="item-tag">Traditional</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Malawian Tea" data-price="1500">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+              
+              <div class="menu-item-card slide-up" style="animation-delay: 0.2s;">
+                <div class="menu-item-image">
+                  <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Soft Drinks">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="soft-drinks">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Soft Drinks</h3>
+                  <p class="item-description">Coca-Cola, Fanta, or Sprite - chilled to perfection</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 1,200</span>
+                    <span class="item-tag">Cold</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Soft Drinks" data-price="1200">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+
+              <div class="menu-item-card slide-up" style="animation-delay: 0.3s;">
+                <div class="menu-item-image">
+                  <img src="images/13.jpg" alt="Fresh Coconut Water">
+                  <div class="menu-item-overlay">
+                    <button class="btn btn-outline quick-view" data-item="coconut-water">Quick View</button>
+                  </div>
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="item-name">Fresh Coconut Water</h3>
+                  <p class="item-description">Natural coconut water served straight from the coconut - refreshing and healthy</p>
+                  <div class="item-meta">
+                    <span class="item-price">MK 2,500</span>
+                    <span class="item-tag vegan">Vegan</span>
+                  </div>
+                  <button class="btn btn-primary add-to-cart-btn" data-item="Fresh Coconut Water" data-price="2500">
+                    <i class="fas fa-plus"></i> Add to Order
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Offers -->
+  <section class="special-offers">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Weekly Specials</h2>
+        <p class="section-subtitle">Don't miss our limited-time offers and chef's recommendations</p>
+      </div>
+      
+      <div class="offers-grid">
+        <div class="offer-card slide-in-left">
+          <div class="offer-badge">Family Deal</div>
+          <div class="offer-image">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Weekend Family Platter">
+          </div>
+          <div class="offer-content">
+            <h3>Weekend Family Platter</h3>
+            <p>Enjoy our special family platter with a variety of Malawian dishes including Nsima, Chicken Stew, Vegetables, and Fish - perfect for sharing with family and friends.</p>
+            <div class="offer-price">
+              <span class="original-price">MK 18,000</span>
+              <span class="discount-price">MK 15,000</span>
+            </div>
+            <div class="offer-details">
+              <span><i class="fas fa-users"></i> Serves 4-5 people</span>
+              <span><i class="fas fa-clock"></i> Available weekends only</span>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Order Now</a>
+          </div>
+        </div>
+        
+        <div class="offer-card slide-in-right">
+          <div class="offer-badge">Vegetarian Special</div>
+          <div class="offer-image">
+            <img src="images/13.jpg" alt="Vegetarian Feast">
+          </div>
+          <div class="offer-content">
+            <h3>Vegetarian Feast</h3>
+            <p>A complete vegetarian meal with multiple dishes including Vegetable Curry, Bean Stew, Fresh Salad, and Nsima - perfect for plant-based diets and health-conscious diners.</p>
+            <div class="offer-price">
+              <span class="original-price">MK 9,000</span>
+              <span class="discount-price">MK 7,500</span>
+            </div>
+            <div class="offer-details">
+              <span><i class="fas fa-leaf"></i> 100% Plant-based</span>
+              <span><i class="fas fa-star"></i> Chef's Recommendation</span>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Menu -->
+  <section class="download-menu">
+    <div class="container">
+      <div class="download-content">
+        <h2>Download Our Full Menu</h2>
+        <p>Get our complete menu with all dishes, prices, and special offers to plan your visit</p>
+        <a href="#" class="btn btn-primary">
+          <i class="fas fa-download"></i> Download PDF Menu
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Max & Sherry Restaurant</h3>
+          <p>Experience the authentic taste of Malawi in the heart of Blantyre. Family recipes, fresh ingredients, and warm hospitality.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <ul class="contact-info">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>New Naperi, Blantyre, Malawi</span>
+            </li>
+            <li>
+              <i class="fas fa-phone"></i>
+              <span>+265 995 70 08 00</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>maxandsherrylounge@gmail.com</span>
+            </li>
+            <li>
+              <i class="fas fa-clock"></i>
+              <span>Mon-Sun: 8am - 10pm</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Newsletter</h4>
+          <p>Subscribe to get updates on new dishes and special offers</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Max & Sherry Restaurant. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Cart Icon -->
+  <div class="cart-icon" id="cartIcon">
+    <i class="fas fa-shopping-cart"></i>
+    <span class="cart-count">0</span>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
